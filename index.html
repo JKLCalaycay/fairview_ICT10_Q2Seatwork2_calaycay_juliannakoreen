@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&display=swap" rel="stylesheet">
+    <title>Student Grade Calculator</title>
+
+<style>
+.page1 {
+  background: #fff5f5;
+  padding: 30px;
+  margin-top: 40px;
+  border-radius: 12px;
+  width: 50%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+</style>
+
+</head>
+<body>
+
+  <center>
+
+  <div class="page1">
+    <br><br><br><br>
+  <div class="calculator">
+
+    <!--Hi maam sorry if my code doesnt work properly I tried my best but I was absent last monday so I dont think I completely understand how to do sw 2 the codes i used
+    here are from my old projects and from the guidelines in the post you posted in the vn, I also asked help from my friends!!-->
+
+    <h1>STUDENT GRADE CALCULATOR</h1>
+
+    <h1>Enter your name</h1>
+    <br>
+    <div class="mb-3">
+    <p>First Name:</p>
+    <input type="text" id="first_name" placeholder="Enter your first name">
+    </div>
+
+    <div class="md-3">
+      <p>Last Name:</p>
+      <input type="text" id="last_name" placeholder="Enter your last name">
+    </div>
+
+    <br>
+
+    <!-- this shows the divs and ids that i used for the input boxes (where the person will put their information in)-->
+
+    <h1>Enter your grades</h1>
+
+    <div class="row">
+      <div class="col-6 mb-3">
+      <p>Science:</p>
+      <input type="number" id="sci">
+      </div>
+      <div class="col-6 mb-3">
+      <p>Math:</p>
+      <input type="number" id="math">
+      </div>
+      <div class="col-6 mb-3">
+      <p>English:</p>
+      <input type="number" id="eng">
+      </div>
+      <div class="col-6 mb-3">
+      <p>ICT:</p>
+      <input type="number" id="ict">
+      </div>
+      <div class="col-6 mb-3">
+      <p>Filipino:</p>
+      <input type="number" id="fil">
+      </div>
+      <div class="col-6 mb-3">
+      <p>PE:</p>
+      <input type="number" id="pe">
+      </div>
+    </div>
+
+    <br><br>
+
+    <button type="submit" py-click="general_weighted_average">Get the Average!</button>
+
+    <!-- these are the display ids-->
+
+    <div id="student_info" class="mb-2"></div>
+    <div id="summary" class="mb-2"></div>
+    <div id="output"></div>
+
+  </div>
+</center>
+</body>
+</html>
